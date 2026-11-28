@@ -7,12 +7,12 @@ cask "inelcode" do
   desc "Native macOS IDE & AI Client built in C++23, Swift, and Lua 5.4"
   homepage "https://github.com/hakootunix/inel-code-releases"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "InelCode.app"
 
-  postflight do
+  postflight_steps do
     system_command "/usr/bin/xattr",
                    args: ["-cr", "#{appdir}/InelCode.app"],
                    sudo: false
