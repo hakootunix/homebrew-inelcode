@@ -3,6 +3,7 @@ cask "inelcode" do
   sha256 "9b488752879a4f86902d8dec7608ce00a4c9979f76f6066ff03842986a3a613e"
 
   url "https://github.com{version}/InelCode-1.0.0-arm64.dmg"
+
   name "InelCode"
   desc "Native macOS IDE & AI Client built in C++23, Swift, and Lua 5.4"
   homepage "https://github.com"
