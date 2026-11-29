@@ -8,8 +8,4 @@ cask "inelcode" do
   homepage "https://github.com"
 
   app "InelCode.app"
-
-  postflight_steps do
-    system_command "/usr/bin/xattr", args: ["-cr", "/Applications/InelCode.app"]
-  end
 end
