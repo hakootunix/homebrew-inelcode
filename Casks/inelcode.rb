@@ -9,7 +9,7 @@ cask "inelcode" do
 
   app "InelCode.app"
 
-  postflight do
+  postflight_steps do
     system_command "/usr/bin/xattr", args: ["-cr", "/Applications/InelCode.app"]
   end
 end
