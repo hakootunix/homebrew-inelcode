@@ -1,6 +1,6 @@
 cask "inelcode" do
   version "1.0.0-beta"
-  sha256 "0b6262fbd96ec87f7378db664c8798b0de9e2fb7cd3f919bc0b02f10c5b54f23"
+  sha256 "95dc42cc8640d3b989ee97f18172d3b170b60416cb892b26d139619cb2be759f"
 
   url "https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg"
   name "InelCode"
