@@ -1,6 +1,6 @@
 cask "inelcode" do
   version "1.0.0"
-  sha256 "519c634a50e6dd93bdef0722f7b009af29caf452cf77c2f94d6e11f56edef1cb"
+  sha256 "c11c768fd39a000ff5bd3920e134ae37083b5365c66d601f4d00f6f8ea3b82ee"
 
   url "https://github.com/hakootunix/inelcode-macos-releases/releases/download/v1.0.0/InelCode-1.0.0-arm64.dmg"
   name "InelCode"
